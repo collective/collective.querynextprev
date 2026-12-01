@@ -42,7 +42,7 @@ setup(
     zip_safe=False,
     python_requires=">=3.11",
     install_requires=[
-        "collective.beaker",
+        "collective.beaker>=2.0.0",
         "plone.api",
         "plone.app.layout",
         "plone.protect",
@@ -51,7 +51,7 @@ setup(
     ],
     extras_require={
         "test": [
-            "eea.facetednavigation > 8.2",
+            "eea.facetednavigation>=17.0.0",
             "plone.app.robotframework[debug]",
             "plone.app.testing",
             "plone.base",

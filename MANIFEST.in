@@ -1,5 +1,4 @@
 include *.cfg *.rst *.in *.ini .coveragerc Makefile requirements*.txt
-exclude *-mxdev.txt
 recursive-include docs *.GPL
 recursive-include docs *.rst
 recursive-include src *.gitkeep
