@@ -1,6 +1,5 @@
 *** Settings ***
 Documentation  Next/Previous navigation through the results of a faceted search.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
 Resource  querynextprev.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

@@ -1,9 +1,10 @@
 *** Settings ***
-Documentation  collective.querynextprev keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.0 syntax (shared with the Plone 4.3 environment).
+Documentation  collective.querynextprev keywords.
 ...            Fixture (testing.create_search_pages): faceted folder "search-pages" listing Page 1, Page 2, Page 3.
 ...            Selectors: eea.facetednavigation and this package.
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  plone/app/robotframework/keywords.robot
+Resource  plone/app/robotframework/selenium.robot
+Library  Remote  ${PLONE_URL}/RobotRemote
 
 
 *** Variables ***
@@ -17,6 +18,15 @@ Open a manager browser
     Open test browser
     Set window size  1280  2000
     Enable autologin as  Manager
+
+The content title is
+    [Arguments]  ${title}
+    Wait until element contains  css=#content header h1  ${title}
+
+Click the faceted result
+    [Documentation]  eea.facetednavigation preview card: title in h5, link "Read more"
+    [Arguments]  ${title}
+    Click element  xpath=//*[@id="faceted-results"]//*[contains(@class, "card-body")][h5[normalize-space()="${title}"]]//a
 
 Search the pages
     Go to  ${PLONE_URL}/search-pages
