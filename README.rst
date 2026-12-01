@@ -39,6 +39,13 @@ Install collective.querynextprev by adding it to your buildout::
 and then running "bin/buildout"
 
 
+Versions
+--------
+
+- Version 1.x is for Plone 6+ only
+- Version 0.x is for Plone 4
+
+
 Contribute
 ----------
 
