@@ -2,8 +2,8 @@ Changelog
 =========
 
 
-1.0.0 (unreleased)
-------------------
+1.0 (2026-12-01)
+----------------
 
 - Migrated to Plone 6.2 / Python 3, based on the work started by @laulaz on
   `python3`: Plone 6.1 / 6.2 support (sessions through collective.beaker),
